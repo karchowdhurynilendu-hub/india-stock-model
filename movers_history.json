@@ -5983,5 +5983,110 @@
         "pct_change": 4.68
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "movers": [
+      {
+        "ticker": "URBANCO.NS",
+        "name": "Urban Company",
+        "pct_change": 11.39
+      },
+      {
+        "ticker": "FORCEMOT.NS",
+        "name": "Force Motors",
+        "pct_change": 12.73
+      },
+      {
+        "ticker": "SONACOMS.NS",
+        "name": "Sona BLW Precision Forgings",
+        "pct_change": 9.44
+      },
+      {
+        "ticker": "GESHIP.NS",
+        "name": "The Great Eastern Shipping Company",
+        "pct_change": 8.82
+      },
+      {
+        "ticker": "BLS.NS",
+        "name": "BLS International Services",
+        "pct_change": 8.0
+      },
+      {
+        "ticker": "NETWEB.NS",
+        "name": "Netweb Technologies India",
+        "pct_change": 7.99
+      },
+      {
+        "ticker": "PPLPHARMA.NS",
+        "name": "Piramal Pharma",
+        "pct_change": 7.99
+      },
+      {
+        "ticker": "FIRSTCRY.NS",
+        "name": "Brainbees Solutions (FirstCry)",
+        "pct_change": 7.89
+      },
+      {
+        "ticker": "AEGISLOG.NS",
+        "name": "Aegis Logistics",
+        "pct_change": 7.6
+      },
+      {
+        "ticker": "TRITURBINE.NS",
+        "name": "Triveni Turbine",
+        "pct_change": 6.35
+      },
+      {
+        "ticker": "WOCKPHARMA.NS",
+        "name": "Wockhardt",
+        "pct_change": 6.31
+      },
+      {
+        "ticker": "PINELABS.NS",
+        "name": "Pine Labs",
+        "pct_change": 5.64
+      },
+      {
+        "ticker": "JYOTICNC.NS",
+        "name": "Jyoti CNC Automation",
+        "pct_change": 5.61
+      },
+      {
+        "ticker": "CRAFTSMAN.NS",
+        "name": "Craftsman Automation",
+        "pct_change": 5.35
+      },
+      {
+        "ticker": "RAINBOW.NS",
+        "name": "Rainbow Childrens Hosp",
+        "pct_change": 5.25
+      },
+      {
+        "ticker": "DEEPAKFERT.NS",
+        "name": "Deepak Fertilisers & Petrochemicals Corp",
+        "pct_change": 5.12
+      },
+      {
+        "ticker": "GRSE.NS",
+        "name": "Garden Reach Shipbuilders & Engineers",
+        "pct_change": 4.55
+      },
+      {
+        "ticker": "GROWW.NS",
+        "name": "Groww (Billionbrains Garage Ventures)",
+        "pct_change": 4.22
+      },
+      {
+        "ticker": "SAILIFE.NS",
+        "name": "Sai Life Sciences",
+        "pct_change": 4.13
+      },
+      {
+        "ticker": "COHANCE.NS",
+        "name": "Cohance Lifesciences",
+        "pct_change": 3.79
+      }
+    ]
   }
 ]
