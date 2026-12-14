@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:40:59.468661+00:00",
+  "generated_at": "2026-12-14T20:39:20.172431+00:00",
   "model": "Trend + momentum (RSI) + volume confirmation",
   "strategy_file": "trend_momentum_volume",
   "hold_period_days_for_backtest": 10,
