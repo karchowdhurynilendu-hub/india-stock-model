@@ -6718,5 +6718,110 @@
         "pct_change": 2.8
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "movers": [
+      {
+        "ticker": "CGCL.NS",
+        "name": "Capri Global Capital",
+        "pct_change": 16.61
+      },
+      {
+        "ticker": "FORCEMOT.NS",
+        "name": "Force Motors",
+        "pct_change": 12.9
+      },
+      {
+        "ticker": "TENNIND.NS",
+        "name": "Tenneco Clean Air India",
+        "pct_change": 8.57
+      },
+      {
+        "ticker": "ASTERDM.NS",
+        "name": "Aster DM Healthcare",
+        "pct_change": 7.66
+      },
+      {
+        "ticker": "CRAFTSMAN.NS",
+        "name": "Craftsman Automation",
+        "pct_change": 6.68
+      },
+      {
+        "ticker": "HSCL.NS",
+        "name": "Himadri Speciality Chemical",
+        "pct_change": 6.48
+      },
+      {
+        "ticker": "DATAPATTNS.NS",
+        "name": "Data Patterns (India)",
+        "pct_change": 6.15
+      },
+      {
+        "ticker": "NAVINFLUOR.NS",
+        "name": "Navin Fluorine International",
+        "pct_change": 6.13
+      },
+      {
+        "ticker": "CROMPTON.NS",
+        "name": "Crompton Greaves Consumer Electricals",
+        "pct_change": 6.08
+      },
+      {
+        "ticker": "ANGELONE.NS",
+        "name": "Angel One",
+        "pct_change": 5.59
+      },
+      {
+        "ticker": "KEC.NS",
+        "name": "KEC International",
+        "pct_change": 5.53
+      },
+      {
+        "ticker": "PWL.NS",
+        "name": "PhysicsWallah",
+        "pct_change": 5.16
+      },
+      {
+        "ticker": "CAMS.NS",
+        "name": "Computer Age Management Services",
+        "pct_change": 4.75
+      },
+      {
+        "ticker": "KFINTECH.NS",
+        "name": "KFin Technologies",
+        "pct_change": 4.53
+      },
+      {
+        "ticker": "PPLPHARMA.NS",
+        "name": "Piramal Pharma",
+        "pct_change": 4.08
+      },
+      {
+        "ticker": "NEULANDLAB.NS",
+        "name": "Neuland Laboratories",
+        "pct_change": 4.01
+      },
+      {
+        "ticker": "NATCOPHARM.NS",
+        "name": "Natco Pharma",
+        "pct_change": 4.0
+      },
+      {
+        "ticker": "BLS.NS",
+        "name": "BLS International Services",
+        "pct_change": 3.71
+      },
+      {
+        "ticker": "CREDITACC.NS",
+        "name": "CreditAccess Grameen",
+        "pct_change": 3.65
+      },
+      {
+        "ticker": "GRAVITA.NS",
+        "name": "Gravita India",
+        "pct_change": 3.53
+      }
+    ]
   }
 ]
