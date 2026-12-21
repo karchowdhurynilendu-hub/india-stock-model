@@ -7138,5 +7138,110 @@
         "pct_change": 3.75
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "movers": [
+      {
+        "ticker": "DATAPATTNS.NS",
+        "name": "Data Patterns (India)",
+        "pct_change": 11.39
+      },
+      {
+        "ticker": "BLS.NS",
+        "name": "BLS International Services",
+        "pct_change": 22.42
+      },
+      {
+        "ticker": "WELCORP.NS",
+        "name": "Welspun Corp",
+        "pct_change": 9.41
+      },
+      {
+        "ticker": "CROMPTON.NS",
+        "name": "Crompton Greaves Consumer Electricals",
+        "pct_change": 9.04
+      },
+      {
+        "ticker": "AEGISLOG.NS",
+        "name": "Aegis Logistics",
+        "pct_change": 8.38
+      },
+      {
+        "ticker": "SAILIFE.NS",
+        "name": "Sai Life Sciences",
+        "pct_change": 6.01
+      },
+      {
+        "ticker": "AFFLE.NS",
+        "name": "Affle (India)",
+        "pct_change": 5.52
+      },
+      {
+        "ticker": "TRITURBINE.NS",
+        "name": "Triveni Turbine",
+        "pct_change": 5.5
+      },
+      {
+        "ticker": "URBANCO.NS",
+        "name": "Urban Company",
+        "pct_change": 5.19
+      },
+      {
+        "ticker": "AARTIIND.NS",
+        "name": "Aarti Industries",
+        "pct_change": 4.86
+      },
+      {
+        "ticker": "CESC.NS",
+        "name": "CESC Ltd",
+        "pct_change": 4.77
+      },
+      {
+        "ticker": "BEML.NS",
+        "name": "BEML Ltd",
+        "pct_change": 4.55
+      },
+      {
+        "ticker": "POONAWALLA.NS",
+        "name": "Poonawalla Fincorp",
+        "pct_change": 3.88
+      },
+      {
+        "ticker": "ASTERDM.NS",
+        "name": "Aster DM Healthcare",
+        "pct_change": 3.49
+      },
+      {
+        "ticker": "GROWW.NS",
+        "name": "Groww (Billionbrains Garage Ventures)",
+        "pct_change": 3.03
+      },
+      {
+        "ticker": "MEESHO.NS",
+        "name": "Meesho",
+        "pct_change": 2.95
+      },
+      {
+        "ticker": "SARDAEN.NS",
+        "name": "Sarda Energy & Minerals",
+        "pct_change": 2.88
+      },
+      {
+        "ticker": "ANANDRATHI.NS",
+        "name": "Anand Rathi Wealth",
+        "pct_change": 2.87
+      },
+      {
+        "ticker": "STARHEALTH.NS",
+        "name": "Star Health and Allied Insurance",
+        "pct_change": 2.86
+      },
+      {
+        "ticker": "COHANCE.NS",
+        "name": "Cohance Lifesciences",
+        "pct_change": 2.26
+      }
+    ]
   }
 ]
