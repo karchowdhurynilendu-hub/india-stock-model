@@ -1,425 +1,5 @@
 [
   {
-    "date": "2026-09-24",
-    "movers": [
-      {
-        "ticker": "OLAELEC.NS",
-        "name": "Ola Electric Mobility",
-        "pct_change": 15.0
-      },
-      {
-        "ticker": "WHIRLPOOL.NS",
-        "name": "Whirlpool of India",
-        "pct_change": 14.81
-      },
-      {
-        "ticker": "MEESHO.NS",
-        "name": "Meesho",
-        "pct_change": 12.5
-      },
-      {
-        "ticker": "WELCORP.NS",
-        "name": "Welspun Corp",
-        "pct_change": 9.73
-      },
-      {
-        "ticker": "POONAWALLA.NS",
-        "name": "Poonawalla Fincorp",
-        "pct_change": 7.21
-      },
-      {
-        "ticker": "BANDHANBNK.NS",
-        "name": "Bandhan Bank",
-        "pct_change": 7.2
-      },
-      {
-        "ticker": "SONACOMS.NS",
-        "name": "Sona BLW Precision Forgings",
-        "pct_change": 5.6
-      },
-      {
-        "ticker": "URBANCO.NS",
-        "name": "Urban Company",
-        "pct_change": 5.3
-      },
-      {
-        "ticker": "FIRSTCRY.NS",
-        "name": "Brainbees Solutions (FirstCry)",
-        "pct_change": 4.69
-      },
-      {
-        "ticker": "PWL.NS",
-        "name": "PhysicsWallah",
-        "pct_change": 3.85
-      },
-      {
-        "ticker": "IIFL.NS",
-        "name": "IIFL Finance",
-        "pct_change": 3.76
-      },
-      {
-        "ticker": "COHANCE.NS",
-        "name": "Cohance Lifesciences",
-        "pct_change": 3.35
-      },
-      {
-        "ticker": "NAVINFLUOR.NS",
-        "name": "Navin Fluorine International",
-        "pct_change": 2.9
-      },
-      {
-        "ticker": "LALPATHLAB.NS",
-        "name": "Dr Lal PathLabs",
-        "pct_change": 2.58
-      },
-      {
-        "ticker": "MANAPPURAM.NS",
-        "name": "Manappuram Finance",
-        "pct_change": 2.56
-      },
-      {
-        "ticker": "HDFCBANK.NS",
-        "name": "HDFC Bank",
-        "pct_change": 2.49
-      },
-      {
-        "ticker": "HINDCOPPER.NS",
-        "name": "Hindustan Copper",
-        "pct_change": 2.42
-      },
-      {
-        "ticker": "RBLBANK.NS",
-        "name": "RBL Bank",
-        "pct_change": 2.07
-      },
-      {
-        "ticker": "HBLENGINE.NS",
-        "name": "HBL Engineering",
-        "pct_change": 1.88
-      },
-      {
-        "ticker": "KEI.NS",
-        "name": "KEI Industries",
-        "pct_change": 1.84
-      }
-    ]
-  },
-  {
-    "date": "2026-09-24",
-    "movers": [
-      {
-        "ticker": "WELCORP.NS",
-        "name": "Welspun Corp",
-        "pct_change": 15.36
-      },
-      {
-        "ticker": "POONAWALLA.NS",
-        "name": "Poonawalla Fincorp",
-        "pct_change": 10.73
-      },
-      {
-        "ticker": "BANDHANBNK.NS",
-        "name": "Bandhan Bank",
-        "pct_change": 10.94
-      },
-      {
-        "ticker": "OLAELEC.NS",
-        "name": "Ola Electric Mobility",
-        "pct_change": 12.43
-      },
-      {
-        "ticker": "WHIRLPOOL.NS",
-        "name": "Whirlpool of India",
-        "pct_change": 18.24
-      },
-      {
-        "ticker": "MEESHO.NS",
-        "name": "Meesho",
-        "pct_change": 10.84
-      },
-      {
-        "ticker": "WOCKPHARMA.NS",
-        "name": "Wockhardt",
-        "pct_change": 15.25
-      },
-      {
-        "ticker": "IKS.NS",
-        "name": "Inventurus Knowledge Solutions",
-        "pct_change": 10.61
-      },
-      {
-        "ticker": "JYOTICNC.NS",
-        "name": "Jyoti CNC Automation",
-        "pct_change": 13.75
-      },
-      {
-        "ticker": "HBLENGINE.NS",
-        "name": "HBL Engineering",
-        "pct_change": 8.47
-      },
-      {
-        "ticker": "SONACOMS.NS",
-        "name": "Sona BLW Precision Forgings",
-        "pct_change": 8.46
-      },
-      {
-        "ticker": "ANANTRAJ.NS",
-        "name": "Anant Raj",
-        "pct_change": 8.28
-      },
-      {
-        "ticker": "IIFL.NS",
-        "name": "IIFL Finance",
-        "pct_change": 8.13
-      },
-      {
-        "ticker": "PWL.NS",
-        "name": "PhysicsWallah",
-        "pct_change": 6.73
-      },
-      {
-        "ticker": "GESHIP.NS",
-        "name": "The Great Eastern Shipping Company",
-        "pct_change": 6.63
-      },
-      {
-        "ticker": "COHANCE.NS",
-        "name": "Cohance Lifesciences",
-        "pct_change": 6.58
-      },
-      {
-        "ticker": "HINDCOPPER.NS",
-        "name": "Hindustan Copper",
-        "pct_change": 6.52
-      },
-      {
-        "ticker": "FIRSTCRY.NS",
-        "name": "Brainbees Solutions (FirstCry)",
-        "pct_change": 6.11
-      },
-      {
-        "ticker": "RBLBANK.NS",
-        "name": "RBL Bank",
-        "pct_change": 5.94
-      },
-      {
-        "ticker": "IFCI.NS",
-        "name": "IFCI Ltd",
-        "pct_change": 5.9
-      }
-    ]
-  },
-  {
-    "date": "2026-09-24",
-    "movers": [
-      {
-        "ticker": "WELCORP.NS",
-        "name": "Welspun Corp",
-        "pct_change": 15.36
-      },
-      {
-        "ticker": "POONAWALLA.NS",
-        "name": "Poonawalla Fincorp",
-        "pct_change": 10.73
-      },
-      {
-        "ticker": "BANDHANBNK.NS",
-        "name": "Bandhan Bank",
-        "pct_change": 10.94
-      },
-      {
-        "ticker": "OLAELEC.NS",
-        "name": "Ola Electric Mobility",
-        "pct_change": 12.43
-      },
-      {
-        "ticker": "WHIRLPOOL.NS",
-        "name": "Whirlpool of India",
-        "pct_change": 18.24
-      },
-      {
-        "ticker": "MEESHO.NS",
-        "name": "Meesho",
-        "pct_change": 10.84
-      },
-      {
-        "ticker": "WOCKPHARMA.NS",
-        "name": "Wockhardt",
-        "pct_change": 15.25
-      },
-      {
-        "ticker": "IKS.NS",
-        "name": "Inventurus Knowledge Solutions",
-        "pct_change": 10.61
-      },
-      {
-        "ticker": "JYOTICNC.NS",
-        "name": "Jyoti CNC Automation",
-        "pct_change": 13.75
-      },
-      {
-        "ticker": "HBLENGINE.NS",
-        "name": "HBL Engineering",
-        "pct_change": 8.47
-      },
-      {
-        "ticker": "SONACOMS.NS",
-        "name": "Sona BLW Precision Forgings",
-        "pct_change": 8.46
-      },
-      {
-        "ticker": "ANANTRAJ.NS",
-        "name": "Anant Raj",
-        "pct_change": 8.28
-      },
-      {
-        "ticker": "IIFL.NS",
-        "name": "IIFL Finance",
-        "pct_change": 8.13
-      },
-      {
-        "ticker": "PWL.NS",
-        "name": "PhysicsWallah",
-        "pct_change": 6.73
-      },
-      {
-        "ticker": "GESHIP.NS",
-        "name": "The Great Eastern Shipping Company",
-        "pct_change": 6.63
-      },
-      {
-        "ticker": "COHANCE.NS",
-        "name": "Cohance Lifesciences",
-        "pct_change": 6.58
-      },
-      {
-        "ticker": "HINDCOPPER.NS",
-        "name": "Hindustan Copper",
-        "pct_change": 6.52
-      },
-      {
-        "ticker": "FIRSTCRY.NS",
-        "name": "Brainbees Solutions (FirstCry)",
-        "pct_change": 6.11
-      },
-      {
-        "ticker": "RBLBANK.NS",
-        "name": "RBL Bank",
-        "pct_change": 5.94
-      },
-      {
-        "ticker": "IFCI.NS",
-        "name": "IFCI Ltd",
-        "pct_change": 5.9
-      }
-    ]
-  },
-  {
-    "date": "2026-09-24",
-    "movers": [
-      {
-        "ticker": "WELCORP.NS",
-        "name": "Welspun Corp",
-        "pct_change": 15.36
-      },
-      {
-        "ticker": "POONAWALLA.NS",
-        "name": "Poonawalla Fincorp",
-        "pct_change": 10.73
-      },
-      {
-        "ticker": "BANDHANBNK.NS",
-        "name": "Bandhan Bank",
-        "pct_change": 10.94
-      },
-      {
-        "ticker": "OLAELEC.NS",
-        "name": "Ola Electric Mobility",
-        "pct_change": 12.43
-      },
-      {
-        "ticker": "WHIRLPOOL.NS",
-        "name": "Whirlpool of India",
-        "pct_change": 18.24
-      },
-      {
-        "ticker": "MEESHO.NS",
-        "name": "Meesho",
-        "pct_change": 10.84
-      },
-      {
-        "ticker": "WOCKPHARMA.NS",
-        "name": "Wockhardt",
-        "pct_change": 15.25
-      },
-      {
-        "ticker": "IKS.NS",
-        "name": "Inventurus Knowledge Solutions",
-        "pct_change": 10.61
-      },
-      {
-        "ticker": "JYOTICNC.NS",
-        "name": "Jyoti CNC Automation",
-        "pct_change": 13.75
-      },
-      {
-        "ticker": "HBLENGINE.NS",
-        "name": "HBL Engineering",
-        "pct_change": 8.47
-      },
-      {
-        "ticker": "SONACOMS.NS",
-        "name": "Sona BLW Precision Forgings",
-        "pct_change": 8.46
-      },
-      {
-        "ticker": "ANANTRAJ.NS",
-        "name": "Anant Raj",
-        "pct_change": 8.28
-      },
-      {
-        "ticker": "IIFL.NS",
-        "name": "IIFL Finance",
-        "pct_change": 8.13
-      },
-      {
-        "ticker": "PWL.NS",
-        "name": "PhysicsWallah",
-        "pct_change": 6.73
-      },
-      {
-        "ticker": "GESHIP.NS",
-        "name": "The Great Eastern Shipping Company",
-        "pct_change": 6.63
-      },
-      {
-        "ticker": "COHANCE.NS",
-        "name": "Cohance Lifesciences",
-        "pct_change": 6.58
-      },
-      {
-        "ticker": "HINDCOPPER.NS",
-        "name": "Hindustan Copper",
-        "pct_change": 6.52
-      },
-      {
-        "ticker": "FIRSTCRY.NS",
-        "name": "Brainbees Solutions (FirstCry)",
-        "pct_change": 6.11
-      },
-      {
-        "ticker": "RBLBANK.NS",
-        "name": "RBL Bank",
-        "pct_change": 5.94
-      },
-      {
-        "ticker": "IFCI.NS",
-        "name": "IFCI Ltd",
-        "pct_change": 5.9
-      }
-    ]
-  },
-  {
     "date": "2026-09-25",
     "movers": [
       {
@@ -6926,6 +6506,111 @@
         "ticker": "ANANDRATHI.NS",
         "name": "Anand Rathi Wealth",
         "pct_change": 3.9
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "movers": [
+      {
+        "ticker": "AEGISLOG.NS",
+        "name": "Aegis Logistics",
+        "pct_change": 12.91
+      },
+      {
+        "ticker": "JBMA.NS",
+        "name": "JBM Auto",
+        "pct_change": 12.18
+      },
+      {
+        "ticker": "FIRSTCRY.NS",
+        "name": "Brainbees Solutions (FirstCry)",
+        "pct_change": 8.22
+      },
+      {
+        "ticker": "INOXWIND.NS",
+        "name": "Inox Wind",
+        "pct_change": 6.96
+      },
+      {
+        "ticker": "GMDCLTD.NS",
+        "name": "Gujarat Mineral Development Corporation",
+        "pct_change": 6.49
+      },
+      {
+        "ticker": "COHANCE.NS",
+        "name": "Cohance Lifesciences",
+        "pct_change": 6.32
+      },
+      {
+        "ticker": "FORCEMOT.NS",
+        "name": "Force Motors",
+        "pct_change": 5.3
+      },
+      {
+        "ticker": "URBANCO.NS",
+        "name": "Urban Company",
+        "pct_change": 4.87
+      },
+      {
+        "ticker": "KEC.NS",
+        "name": "KEC International",
+        "pct_change": 4.47
+      },
+      {
+        "ticker": "AFFLE.NS",
+        "name": "Affle (India)",
+        "pct_change": 4.46
+      },
+      {
+        "ticker": "KAYNES.NS",
+        "name": "Kaynes Technology India",
+        "pct_change": 4.36
+      },
+      {
+        "ticker": "SAILIFE.NS",
+        "name": "Sai Life Sciences",
+        "pct_change": 4.34
+      },
+      {
+        "ticker": "STARHEALTH.NS",
+        "name": "Star Health and Allied Insurance",
+        "pct_change": 3.65
+      },
+      {
+        "ticker": "NATCOPHARM.NS",
+        "name": "Natco Pharma",
+        "pct_change": 3.35
+      },
+      {
+        "ticker": "NEULANDLAB.NS",
+        "name": "Neuland Laboratories",
+        "pct_change": 3.16
+      },
+      {
+        "ticker": "DATAPATTNS.NS",
+        "name": "Data Patterns (India)",
+        "pct_change": 3.11
+      },
+      {
+        "ticker": "BEML.NS",
+        "name": "BEML Ltd",
+        "pct_change": 3.06
+      },
+      {
+        "ticker": "MANAPPURAM.NS",
+        "name": "Manappuram Finance",
+        "pct_change": 2.97
+      },
+      {
+        "ticker": "TRITURBINE.NS",
+        "name": "Triveni Turbine",
+        "pct_change": 2.93
+      },
+      {
+        "ticker": "CROMPTON.NS",
+        "name": "Crompton Greaves Consumer Electricals",
+        "pct_change": 2.86
       }
     ]
   }
